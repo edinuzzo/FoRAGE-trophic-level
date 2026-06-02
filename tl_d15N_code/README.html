@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>README</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown.min.css" />
+  <script
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+  type="text/javascript"></script>
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+<h1 id="delongnitro-trophic-level-estimation-from-δ¹⁵n">2026_DelongNitro
+— Trophic Level Estimation from δ¹⁵N</h1>
+<p>Estimates consumer trophic levels (TL) from stable nitrogen isotope
+data (δ¹⁵N) compiled from the Potapov et al. literature corpus. Each
+estimate is produced both by Monte Carlo simulation (propagating
+uncertainty through all three stochastic terms in the TL equation) and
+by closed-form delta-method approximations, allowing direct comparison
+of the two approaches.</p>
+<hr />
+<h2 id="repository-layout">Repository layout</h2>
+<pre><code>2026_DelongNitro/
+├── data/
+│   ├── extracted_data2_audited - cleaned data.csv   # primary input
+│   ├── potapov_data_trophicest.csv                  # pipeline output
+├── math/
+│   └── Taylor_expansion_elements.nb                 # Mathematica derivation notebook
+├── scripts/
+│   ├── tl_est_potapov.R                             # main analysis pipeline
+│   └── tl_estimate_examplerun.R                     # standalone usage example
+└── src/
+    └── tl_estimation.R                              # core trophic_level() function</code></pre>
+<hr />
+<h2 id="model">Model</h2>
+<p>Trophic level is estimated from:</p>
+<pre><code>TL = λ + (X_c − X_b) / D</code></pre>
+<p>where:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 29%" />
+<col style="width: 45%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>X_c</td>
+<td>Consumer δ¹⁵N</td>
+<td>Normal(μ_c, σ_c)</td>
+</tr>
+<tr class="even">
+<td>X_b</td>
+<td>Baseline δ¹⁵N</td>
+<td>Normal(μ_b, σ_b)</td>
+</tr>
+<tr class="odd">
+<td>D</td>
+<td>Trophic discrimination factor (TDF)</td>
+<td>LogNormal moment-matched to (μ_D, σ_D)</td>
+</tr>
+<tr class="even">
+<td>λ</td>
+<td>Trophic level of the baseline organism</td>
+<td>1 (basal resource) or 2 (primary consumer)</td>
+</tr>
+</tbody>
+</table>
+<p>The TDF is sampled from a log-normal rather than a normal
+distribution to guarantee D &gt; 0 and avoid the extreme-TL outliers
+that arise from a truncated normal with small D values. At typical CV
+values (σ_D / μ_D ≈ 0.3) the log-normal and normal are nearly
+indistinguishable, so MC and delta-method results remain directly
+comparable.</p>
+<h3 id="delta-method-analytical-estimates">Delta-method analytical
+estimates</h3>
+<p>In addition to the Monte Carlo distribution, closed-form
+approximations are derived via a Taylor expansion of the TL function
+around the parameter means. Define the ratio</p>
+<p><span class="math display">\[g = \frac{\mu_c -
+\mu_b}{\mu_D}\]</span></p>
+<p>and the coefficient of variation of the TDF</p>
+<p><span class="math display">\[\mathrm{CV}_D =
+\frac{\sigma_D}{\mu_D}.\]</span></p>
+<p><strong>Mean (2nd-order bias correction):</strong></p>
+<p><span class="math display">\[\overline{TL} = \lambda + g\!\left(1 +
+\mathrm{CV}_D^2\right)\]</span></p>
+<p>The extra <span class="math inline">\(g \cdot
+\mathrm{CV}_D^2\)</span> term corrects for the non-linearity introduced
+by dividing by the uncertain quantity <span
+class="math inline">\(D\)</span>; it vanishes when <span
+class="math inline">\(\sigma_D = 0\)</span>.</p>
+<p><strong>Standard deviation (1st-order):</strong></p>
+<p><span class="math display">\[\mathrm{SD}(TL) = \sqrt{\frac{\sigma_c^2
++ \sigma_b^2 + g^2\,\sigma_D^2}{\mu_D^2}}\]</span></p>
+<p>Each source of uncertainty contributes additively to the variance of
+TL under the assumption that <span class="math inline">\(X_c\)</span>,
+<span class="math inline">\(X_b\)</span>, and <span
+class="math inline">\(D\)</span> are independent. The <span
+class="math inline">\(\sigma_b\)</span> term uses the globally set
+<code>SD_B</code> parameter. The partial derivatives that generate these
+expressions are verified symbolically in
+<code>math/Taylor_expansion_elements.nb</code>.</p>
+<p><strong>When <code>tl_mean_analyt</code> substitutes for
+<code>tl_mean_mc</code>:</strong> The Taylor-expanded mean depends only
+on μ_c, μ_b, λ, μ_D, and σ_D — not σ_c — so it is computed for every row
+regardless of whether a consumer SD is available. Rows that lack σ_c
+receive <code>tl_mean_mc = NA</code> (Monte Carlo simulation requires a
+distribution for <span class="math inline">\(X_c\)</span>) but still
+carry a valid <code>tl_mean_analyt</code>. For those rows
+<code>tl_mean_analyt</code> is the sole point estimate of mean TL. All
+SD estimates (<code>tl_sd_mc</code> and <code>tl_sd_analyt</code>)
+require σ_c and remain NA when it is absent.</p>
+<hr />
+<h2 id="data-files">Data files</h2>
+<h3
+id="dataextracted_data2_audited---cleaned-data.csv-primary-input"><code>data/extracted_data2_audited - cleaned data.csv</code>
+— primary input</h3>
+<p>Each row is one δ¹⁵N observation extracted from the primary
+literature.</p>
+<table>
+<colgroup>
+<col style="width: 38%" />
+<col style="width: 61%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>source_file</code></td>
+<td>Filename of the originating source (maps to entries in
+<code>orig_data_files/</code>).</td>
+</tr>
+<tr class="even">
+<td><code>species</code></td>
+<td>Consumer species name as reported in the source.</td>
+</tr>
+<tr class="odd">
+<td><code>measurement_level</code></td>
+<td>Granularity of the reported value: <code>Individual</code> (single
+measurement), <code>Site mean</code> (mean across individuals at one
+site), or <code>Study mean</code> (mean across an entire study).</td>
+</tr>
+<tr class="even">
+<td><code>d15N</code></td>
+<td>Consumer δ¹⁵N value (‰). For <code>Individual</code> rows this is a
+single measurement; for summary rows it is the reported mean.</td>
+</tr>
+<tr class="odd">
+<td><code>d15N_sd</code></td>
+<td>Standard deviation of δ¹⁵N as reported by the source, if given.</td>
+</tr>
+<tr class="even">
+<td><code>d15N_se</code></td>
+<td>Standard error of δ¹⁵N as reported by the source, if given. SD is
+preferred; SE is converted to SD via SD = SE × √n when only SE and n are
+available.</td>
+</tr>
+<tr class="odd">
+<td><code>d15N_base</code></td>
+<td>δ¹⁵N of the baseline organism used by the source (‰).
+<code>N/A</code> for rows where the baseline correction was already
+applied by the original authors.</td>
+</tr>
+<tr class="even">
+<td><code>source_baseline_corrected</code></td>
+<td><code>yes</code> if the source already subtracted the baseline
+before reporting δ¹⁵N (so μ_b = 0 is used internally); <code>no</code>
+or <code>unknown</code> otherwise.</td>
+</tr>
+<tr class="odd">
+<td><code>base_type</code></td>
+<td>Type of baseline organism: <code>basal resource</code> (sets λ = 1)
+or <code>primary consumers</code> (sets λ = 2). Rows with other or
+ambiguous strings receive λ = NA and cannot be assigned a TL.</td>
+</tr>
+<tr class="even">
+<td><code>reported_n</code></td>
+<td>Sample size as reported. May be an integer, a decimal, or a range
+string (e.g. <code>3-5</code>); ranges are converted to their
+midpoint.</td>
+</tr>
+<tr class="odd">
+<td><code>notes</code></td>
+<td>Free-text notes recorded during data extraction, describing the
+provenance of each value.</td>
+</tr>
+<tr class="even">
+<td><code>sample_context</code></td>
+<td>Additional contextual information about the sample (habitat, tissue
+type, etc.) when recorded.</td>
+</tr>
+<tr class="odd">
+<td><code>site_no</code></td>
+<td>Site identifier within a multi-site study, where applicable.</td>
+</tr>
+<tr class="even">
+<td><code>site_name</code></td>
+<td>Name of the sampling site, where applicable.</td>
+</tr>
+<tr class="odd">
+<td><code>value_type</code></td>
+<td>Describes the nature of the reported value when the source used
+non-standard summary statistics.</td>
+</tr>
+<tr class="even">
+<td><code>reported_overall_mean</code></td>
+<td>Overall study-level mean δ¹⁵N reported by the source (used for
+cross-checking; not used in TL computation).</td>
+</tr>
+<tr class="odd">
+<td><code>reported_overall_sd</code></td>
+<td>Overall study-level SD reported by the source (used for
+cross-checking only).</td>
+</tr>
+<tr class="even">
+<td><code>reported_n_sites</code></td>
+<td>Number of sites pooled in a study-level summary, where
+reported.</td>
+</tr>
+<tr class="odd">
+<td><code>checked_by</code></td>
+<td>Initials of the auditor who verified the extracted values against
+the source.</td>
+</tr>
+<tr class="even">
+<td><code>check_notes</code></td>
+<td>Free-text notes from the audit, documenting any corrections made
+during review.</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="datapotapov_data_trophicest.csv-pipeline-output"><code>data/potapov_data_trophicest.csv</code>
+— pipeline output</h3>
+<p>One row per unique (source × species × measurement_level) group. For
+<code>Individual</code>-level data, multiple raw measurements are first
+aggregated to their group mean and SD before TL estimation;
+<code>Site mean</code> and <code>Study mean</code> rows are passed
+through directly.</p>
+<table>
+<colgroup>
+<col style="width: 38%" />
+<col style="width: 61%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>source_file</code></td>
+<td>As in the input.</td>
+</tr>
+<tr class="even">
+<td><code>species</code></td>
+<td>As in the input.</td>
+</tr>
+<tr class="odd">
+<td><code>measurement_level</code></td>
+<td><code>Individual</code>, <code>Site mean</code>, or
+<code>Study mean</code>.</td>
+</tr>
+<tr class="even">
+<td><code>d15N</code></td>
+<td>Consumer δ¹⁵N mean used for TL estimation (group mean for Individual
+rows; reported mean for summary rows).</td>
+</tr>
+<tr class="odd">
+<td><code>d15N_sd</code></td>
+<td>Consumer δ¹⁵N SD used for TL estimation (σ_c). For Individual rows
+this is computed directly from the raw measurements; for Site/Study mean
+rows it is the resolved SD from the input (raw <code>d15N_sd</code>
+preferred; <code>d15N_se × √n</code> as fallback). NA when
+unavailable.</td>
+</tr>
+<tr class="even">
+<td><code>d15N_base</code></td>
+<td>Baseline δ¹⁵N (μ_b). Carried from input; 0 for pre-corrected
+rows.</td>
+</tr>
+<tr class="odd">
+<td><code>base_type</code></td>
+<td>As in the input.</td>
+</tr>
+<tr class="even">
+<td><code>source_baseline_corrected</code></td>
+<td>As in the input.</td>
+</tr>
+<tr class="odd">
+<td><code>lambda</code></td>
+<td>Trophic level assigned to the baseline organism (1 or 2).</td>
+</tr>
+<tr class="even">
+<td><code>reported_n</code></td>
+<td>Effective sample size (count of valid Individual measurements, or
+reported n for summary rows).</td>
+</tr>
+<tr class="odd">
+<td><code>tl_mean_mc</code></td>
+<td>MC estimate of mean TL. NA when σ_c is unavailable.</td>
+</tr>
+<tr class="even">
+<td><code>tl_sd_mc</code></td>
+<td>MC estimate of the standard deviation of TL. NA when σ_c is
+unavailable.</td>
+</tr>
+<tr class="odd">
+<td><code>tl_mean_analyt</code></td>
+<td>Delta-method estimate of mean TL (2nd-order bias correction).
+Computed even when σ_c is absent because it requires only μ_c, μ_b, λ,
+μ_D, and σ_D — not σ_c.</td>
+</tr>
+<tr class="even">
+<td><code>tl_sd_analyt</code></td>
+<td>Delta-method estimate of the SD of TL (1st-order). NA when σ_c is
+unavailable.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="source-files">Source files</h2>
+<h3
+id="srctl_estimation.r-trophic_level"><code>src/tl_estimation.R</code> —
+<code>trophic_level()</code></h3>
+<p>Core function. Takes summary statistics for one consumer and returns
+a named list with MC and delta-method summaries.</p>
+<p><strong>Signature:</strong></p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">trophic_level</span>(mu_c, sd_c, mu_b, sd_b, mu_D, sd_D, lambda,</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">N =</span> <span class="fl">1e5</span>, <span class="at">seed =</span> <span class="cn">NULL</span>)</span></code></pre></div>
+<p><strong>Arguments:</strong></p>
+<table>
+<colgroup>
+<col style="width: 52%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Argument</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>mu_c</code>, <code>sd_c</code></td>
+<td>Mean and SD of consumer δ¹⁵N (‰).</td>
+</tr>
+<tr class="even">
+<td><code>mu_b</code>, <code>sd_b</code></td>
+<td>Mean and SD of baseline δ¹⁵N (‰). Set <code>sd_b = 0</code> for a
+fixed baseline.</td>
+</tr>
+<tr class="odd">
+<td><code>mu_D</code>, <code>sd_D</code></td>
+<td>Mean and SD of the trophic discrimination factor on the natural
+scale. Defaults in the pipeline: μ_D = 3.40, σ_D = 1.00 (Post
+2002).</td>
+</tr>
+<tr class="even">
+<td><code>lambda</code></td>
+<td>Trophic level of the baseline organism (1 or 2).</td>
+</tr>
+<tr class="odd">
+<td><code>N</code></td>
+<td>Number of Monte Carlo draws (default 10⁵).</td>
+</tr>
+<tr class="even">
+<td><code>seed</code></td>
+<td>Optional RNG seed for reproducibility.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Returns</strong> a named list:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Element</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>mean</code>, <code>sd</code>, <code>median</code></td>
+<td>MC mean, SD, and median of TL.</td>
+</tr>
+<tr class="even">
+<td><code>q025</code>, <code>q975</code></td>
+<td>MC 2.5th and 97.5th percentiles (95% interval).</td>
+</tr>
+<tr class="odd">
+<td><code>delta_mean</code></td>
+<td>Delta-method mean with 2nd-order bias correction: λ + g(1 + CV_D²),
+where g = (μ_c − μ_b)/μ_D and CV_D = σ_D/μ_D.</td>
+</tr>
+<tr class="even">
+<td><code>delta_sd</code></td>
+<td>Delta-method SD (1st-order): √[(σ_c² + σ_b² + g²σ_D²) / μ_D²].</td>
+</tr>
+<tr class="odd">
+<td><code>delta_sd_O2</code></td>
+<td>Delta-method SD (2nd-order).</td>
+</tr>
+<tr class="even">
+<td><code>cv_D</code></td>
+<td>σ_D / μ_D (diagnostic for how closely log-normal and normal
+approximations agree).</td>
+</tr>
+<tr class="odd">
+<td><code>samples</code></td>
+<td>Raw vector of N TL draws.</td>
+</tr>
+<tr class="even">
+<td><code>n</code></td>
+<td>Number of MC draws used.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3
+id="scriptstl_est_potapov.r-main-analysis-pipeline"><code>scripts/tl_est_potapov.R</code>
+— main analysis pipeline</h3>
+<p>Reads the audited input CSV, estimates TL for every species × source
+× measurement-level combination, and writes
+<code>data/potapov_data_trophicest.csv</code>.</p>
+<p><strong>Global parameters</strong> (set at the top of the
+script):</p>
+<table>
+<colgroup>
+<col style="width: 35%" />
+<col style="width: 32%" />
+<col style="width: 32%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>MU_D</code></td>
+<td>3.40</td>
+<td>Mean TDF (Post 2002).</td>
+</tr>
+<tr class="even">
+<td><code>SD_D</code></td>
+<td>1.00</td>
+<td>SD of TDF (Post 2002).</td>
+</tr>
+<tr class="odd">
+<td><code>SD_B</code></td>
+<td>1.0</td>
+<td>Baseline δ¹⁵N SD applied uniformly to all rows (σ_b). Not measured
+from data; represents assumed baseline measurement uncertainty. Change
+this value to propagate different baseline uncertainty assumptions
+through the MC.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pipeline steps:</strong></p>
+<ol type="1">
+<li><strong>Load</strong> — reads the cleaned CSV.</li>
+<li><strong>Parse <code>reported_n</code></strong> — handles integer,
+decimal, and range strings (e.g. <code>"3-5"</code> → 4).</li>
+<li><strong>Resolve σ_c</strong> (<code>sd_resolved</code>) — uses
+<code>d15N_sd</code> directly when available; reconstructs from
+<code>d15N_se × √n</code> otherwise. Rows with neither receive σ_c =
+NA.</li>
+<li><strong>Assign λ</strong> — <code>basal resource</code> → λ = 1;
+<code>primary consumers</code> → λ = 2; ambiguous → λ = NA.</li>
+<li><strong>Compute μ_b</strong> —
+<code>source_baseline_corrected = "yes"</code> rows use μ_b = 0; all
+others use the reported <code>d15N_base</code>.</li>
+<li><strong><code>tl_row()</code> helper</strong> — wraps
+<code>trophic_level()</code> with the global TDF and baseline
+parameters. Returns a named vector of four estimates (MC mean/SD,
+analytical mean/SD). Rows missing μ_c, μ_b, or λ return all NA; rows
+missing σ_c return MC estimates of NA but still compute the analytical
+mean.</li>
+<li><strong>Individual rows</strong> — raw measurements are grouped by
+(source × species); group mean and SD are computed and passed to
+<code>tl_row()</code>. Groups of n = 1 cannot estimate σ_c and receive
+MC = NA.</li>
+<li><strong>Site mean / Study mean rows</strong> — passed directly to
+<code>tl_row()</code> via <code>mapply</code>, using
+<code>sd_resolved</code> as σ_c.</li>
+<li><strong>Export and diagnostics</strong> — combined output written to
+CSV; row counts for MC-computed, analytical-only, and uncomputable rows
+are printed.</li>
+<li><strong>Gut-check plots</strong> — four panels in a 2×2 grid: (i)
+raw δ¹⁵N vs TL; (ii) baseline-shifted δ¹⁵N vs TL with theoretical
+reference lines for λ = 1 and λ = 2; (iii) analytical vs MC mean; (iv)
+analytical vs MC SD. A fifth standalone plot follows: MC mean TL vs MC
+SD of TL on log-log axes.</li>
+</ol>
+<hr />
+<h3
+id="scriptstl_estimate_examplerun.r-standalone-example"><code>scripts/tl_estimate_examplerun.R</code>
+— standalone example</h3>
+<p>Demonstrates direct use of <code>trophic_level()</code> for a single
+consumer with known summary statistics. Shows how to print the
+MC/delta-method summary table and plot the TL posterior histogram.</p>
+<hr />
+<h2
+id="mathtaylor_expansion_elements.nb-delta-method-derivation"><code>math/Taylor_expansion_elements.nb</code>
+— delta method derivation</h2>
+<p>A Mathematica notebook (Wolfram 14.3) that symbolically derives the
+partial derivatives of the TL estimator function f(μ_c, μ_b, μ_D) = (μ_c
+− μ_b) / μ_D needed for the Taylor expansion used in the delta
+method.</p>
+<p>Computed derivatives and their roles:</p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 28%" />
+<col style="width: 24%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Derivative</th>
+<th>Value</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>∂f/∂μ_c</td>
+<td>1/μ_D</td>
+<td>1st-order variance term for σ_c</td>
+</tr>
+<tr class="even">
+<td>∂f/∂μ_b</td>
+<td>−1/μ_D</td>
+<td>1st-order variance term for σ_b</td>
+</tr>
+<tr class="odd">
+<td>∂f/∂μ_D</td>
+<td>−(μ_c − μ_b)/μ_D²</td>
+<td>1st-order variance term for σ_D</td>
+</tr>
+<tr class="even">
+<td>∂²f/∂μ_c∂μ_D = ∂²f/∂μ_D∂μ_c</td>
+<td>−1/μ_D²</td>
+<td>2nd-order bias correction for mean</td>
+</tr>
+<tr class="odd">
+<td>∂²f/∂μ_b∂μ_D = ∂²f/∂μ_D∂μ_b</td>
+<td>1/μ_D²</td>
+<td>2nd-order bias correction for mean</td>
+</tr>
+<tr class="even">
+<td>∂²f/∂μ_D²</td>
+<td>2(μ_c − μ_b)/μ_D³</td>
+<td>2nd-order bias correction for mean</td>
+</tr>
+<tr class="odd">
+<td>∂³f/∂μ_D²∂μ_c</td>
+<td>2/μ_D³</td>
+<td>2nd-order variance correction</td>
+</tr>
+<tr class="even">
+<td>∂³f/∂μ_D²∂μ_b</td>
+<td>−2/μ_D³</td>
+<td>2nd-order variance correction</td>
+</tr>
+</tbody>
+</table>
+<p>These feed into the closed-form expressions for
+<code>delta_mean</code>, <code>delta_sd</code>, and
+<code>delta_sd_O2</code> implemented in
+<code>src/tl_estimation.R</code>.</p>
+<hr />
+<h2 id="running-the-pipeline">Running the pipeline</h2>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># From the project root:</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">setwd</span>(<span class="st">&quot;/path/to/2026_DelongNitro&quot;</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">&quot;scripts/tl_est_potapov.R&quot;</span>)</span></code></pre></div>
+<p>Output is written to <code>data/potapov_data_trophicest.csv</code>.
+To change the baseline uncertainty assumption, edit <code>SD_B</code> at
+the top of <code>tl_est_potapov.R</code> before sourcing.</p>
+</body>
+</html>

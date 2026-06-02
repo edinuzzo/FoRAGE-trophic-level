@@ -1,0 +1,115 @@
+"source_file","species","measurement_level","d15N","d15N_sd","d15N_base","base_type","source_baseline_corrected","lambda","reported_n","tl_mean_mc","tl_sd_mc","tl_mean_analyt","tl_sd_analyt"
+"baltensperger2015.csv","Mustela erminea","Individual",7.425,0.0494974746830585,0.3,"basal resource","no",1,2,3.28159227269686,0.751397807627198,3.27686749440261,0.683084043671247
+"baltensperger2015.csv","Mustela erminea","Study mean",7.425,0.05,0.3,"basal resource","no",1,2,3.27634003907037,0.750328603622376,3.27686749440261,0.68308720964294
+"black_2003.csv","Cyprinus carpio","Site mean",10.23,0.5939696961967,0.85,"primary consumers","no",2,18,4.99489045349813,0.95605360383628,4.99747608385915,0.880581912156362
+"black_2003.csv","Oncorhynchus mykiss (hatchery)","Site mean",9.13,1.92364237840613,0.85,"primary consumers","no",2,11,4.64148968999069,1.0602668887492,4.6459596987584,0.958979482059409
+"black_2003.csv","Oncorhynchus mykiss (wild)","Site mean",10.43,1.07480230740355,0.85,"primary consumers","no",2,32,5.06294625758343,1.02543308281637,5.06138815387747,0.934458327456247
+"black_2003.csv","Oncorhynchus nerka (hatchery)","Site mean",11.5,0.221359436211787,0.85,"primary consumers","no",2,10,5.40171581063899,1.05790147214102,5.40331772847547,0.969278748909707
+"black_2003.csv","Oncorhynchus nerka (wild)","Site mean",10.42,0.563382640840131,0.85,"primary consumers","no",2,6,5.06221080561295,0.979885889198718,5.05819255037655,0.894038754460252
+"black_2003.csv","Perca flavescens (adult)","Site mean",11.38,1.48202564080383,0.85,"primary consumers","no",2,19,5.37104659361815,1.15733864124638,5.36497048646448,1.05178104657334
+"black_2003.csv","Perca flavescens (YOY)","Site mean",9.33,1.23036579926459,0.85,"primary consumers","no",2,18,4.70561510350928,0.954340304283121,4.70987176877671,0.869236969880547
+"campbell_2000.csv","Salvelinus namaycush","Site mean",6.4,0.5,-0.04,"basal resource","no",1,19,3.05933794191477,0.71334791265984,3.05796865458986,0.646903835776373
+"delong_2001.csv","Micropterus salmoides","Site mean",16.16,0.782623792124926,7.04,"basal resource","no",1,5,3.91466454854637,0.95607033503334,3.91439039283533,0.872866519175418
+"delong_2001.csv","Micropterus salmoides","Site mean",16.13,1.94537914042482,7.04,"basal resource","no",1,5,3.90688762588859,1.12387957571578,3.90480358233259,1.01597361198001
+"delong_2001.csv","Micropterus salmoides","Site mean",14.04,0.894427190999916,5.11,"basal resource","no",1,5,3.85644073990031,0.953313949601247,3.85367392631793,0.867440042644725
+"delong_2001.csv","Micropterus salmoides","Site mean",15.23,0.514295634824952,5.11,"basal resource","no",1,5,4.23814048844818,1.0233829017753,4.23395074292693,0.935824727522581
+"delong_2001.csv","Micropterus salmoides","Site mean",17.65,0,8.79,"basal resource","no",1,5,3.82732265183662,0.897708135509572,3.83130470181152,0.820931977201033
+"delong_2001.csv","Micropterus salmoides","Site mean",16.68,0.916787870774914,8.79,"basal resource","no",1,5,3.52433168968182,0.869679632269491,3.52133116222267,0.790603868771891
+"dunton_2012.csv","Saduria entomon (lagoon)","Site mean",8.6,3.46410161513775,4.4,"basal resource","no",1,12,2.33932581531828,1.26882151704948,2.34215347038469,1.12096842234776
+"dunton_2012.csv","Saduria entomon (shelf)","Site mean",8.6,3.46410161513775,4.4,"basal resource","no",1,12,2.34137507066883,1.25514927083084,2.34215347038469,1.12096842234776
+"feder_2011.csv","Paralithodes camtschaticus","Site mean",15.34,0.4,6.4,"primary consumers","no",2,3,4.85567845413454,0.916763821889384,4.85686952981885,0.835718938592985
+"fisher_2001.csv","Cyprinus carpio","Individual",8.56,1.41952104598699,2.91,"basal resource","no",1,6,2.8074505858701,0.785002656317006,2.8055159780175,0.706892777906539
+"fisher_2001.csv","Sander vitreus","Individual",9.1,0.820243866176395,2.91,"basal resource","no",1,2,2.98069263495222,0.725420813373662,2.97807856706696,0.656834018265768
+"gu_1996.csv","Lepomis macrochirus","Site mean",10.06,0.46,4.01,"basal resource","no",1,NA,2.93093088843574,0.675996811374762,2.93334011805414,0.615395491900138
+"gu_1996.csv","Micropterus salmoides","Site mean",12.64,0.53,4.01,"basal resource","no",1,NA,3.75776756071323,0.89509395973452,3.75780582129045,0.817389845721081
+"hecky_1995.csv","Perca flavescens","Individual",7.765,0.360624458405139,0.7,"primary consumers","no",2,2,4.25901230262965,0.751923597101528,4.25769387339711,0.686491602888685
+"hecky_1995.csv","Salvelinus namaycush","Individual",9.94666666666667,0.50408993906511,1,"primary consumers","no",2,6,4.85846426656543,0.92306034192947,4.85899993215279,0.841105928675246
+"hecky_1995.csv","Sander vitreus","Individual",9.49,0.473159592526666,NA,"(uncertain, this is a NA in Potapov, need to go back to source)","unknown",NA,6,NA,NA,NA,NA
+"Herwig_2004.csv","Cyprinus carpio","Site mean",16.63,16.18,9.3,"basal resource","no",1,4,3.33261807640907,5.42319652951404,3.34237736617138,4.80988231481073
+"Herwig_2004.csv","Cyprinus carpio","Site mean",16.82,0.6,9.3,"basal resource","no",1,4,3.40434515951759,0.808983834365595,3.40309383268879,0.735406057019715
+"Herwig_2004.csv","Cyprinus carpio","Site mean",15.14,2.42,9.3,"basal resource","no",1,4,2.8660803896759,1.0306125409563,2.86623244453491,0.921049096195485
+"Herwig_2004.csv","Cyprinus carpio","Site mean",16.12,0.34,9.3,"basal resource","no",1,4,3.18011807068519,0.731891312050265,3.17940158762467,0.666756598061763
+"Herwig_2004.csv","Cyprinus carpio","Site mean",15.07,15.25,9,"basal resource","no",1,4,2.95417250923631,5.14563240892354,2.93973132505597,4.52549271903554
+"Herwig_2004.csv","Cyprinus carpio","Site mean",15.76,0.46,9,"basal resource","no",1,4,3.15842574736793,0.733708596194196,3.16022796661917,0.668409747369432
+"Herwig_2004.csv","Cyprinus carpio","Site mean",15.65,0.26,9,"basal resource","no",1,4,3.12619840519087,0.711290892868832,3.1250763281091,0.650596996174572
+"Herwig_2004.csv","Cyprinus carpio","Site mean",14.53,0.4,9,"basal resource","no",1,4,2.76634823759481,0.633287594846319,2.76716873600651,0.573748568564939
+"Herwig_2004.csv","Lepomis macrochirus","Site mean",14.48,1.6,9.3,"basal resource","no",1,4,2.65307074152194,0.792556842647638,2.65532261347446,0.713266637789889
+"Herwig_2004.csv","Lepomis macrochirus","Site mean",14.19,0.5,9,"basal resource","no",1,4,2.6604289020195,0.615215743246628,2.65851821697537,0.556505444184704
+"hussey_2014.csv","Clupea harengus","Individual",13.49,0.359444015112229,6.8,"primary consumers","no",2,5,4.13735937605787,0.719462961118756,4.13785874211276,0.65772196169895
+"johnson_2002.csv","Oncorhynchus nerka","Site mean",13.1,NA,4,"primary consumers","no",2,1,NA,NA,4.9079991858335,NA
+"johnson_2002.csv","Oncorhynchus nerka","Site mean",11.8,NA,4,"primary consumers","no",2,11,NA,NA,4.49257073071443,NA
+"johnson_2002.csv","Oncorhynchus nerka","Site mean",10.6,NA,4,"primary consumers","no",2,2,NA,NA,4.10909831060452,NA
+"johnson_2002.csv","Oncorhynchus nerka","Site mean",9.72,NA,4,"primary consumers","no",2,1,NA,NA,3.82788520252392,NA
+"johnson_2002.csv","Oncorhynchus nerka","Site mean",9.52,NA,4,"primary consumers","no",2,3,NA,NA,3.7639731325056,NA
+"johnson_2002.csv","Salvelinus namaycush","Site mean",13.16,NA,4,"primary consumers","no",2,2,NA,NA,4.927172806839,NA
+"johnson_2002.csv","Salvelinus namaycush","Site mean",13.7,NA,4,"primary consumers","no",2,15,NA,NA,5.09973539588846,NA
+"johnson_2002.csv","Salvelinus namaycush","Site mean",13.2,NA,4,"primary consumers","no",2,1,NA,NA,4.93995522084266,NA
+"johnson_2002.csv","Salvelinus namaycush","Site mean",12,NA,4,"primary consumers","no",2,15,NA,NA,4.55648280073275,NA
+"johnson_2002.csv","Salvelinus namaycush","Site mean",11.5,NA,4,"primary consumers","no",2,14,NA,NA,4.39670262568695,NA
+"Jones_2003.csv","Abramis brama","Site mean",14.05,0.33,5.63,"basal resource","no",1,6.5,3.68528474617009,0.865048930023115,3.69069814777122,0.79148838015253
+"Jones_2003.csv","Perca fluviatilis","Site mean",16.42,0.2,9.1,"basal resource","no",1,6.5,3.33893847103055,0.768530908262461,3.33918176267047,0.700664273874166
+"Jones_2003.csv","Rutilus rutilus","Site mean",15.61,0.24,9.1,"basal resource","no",1,6.5,3.08054570832691,0.704523775938026,3.08033787909628,0.63923739545155
+"Jones_2003.csv","Rutilus rutilus","Site mean",13.91,0.31,8.13,"basal resource","no",1,7,2.84589897317324,0.64648218790622,2.84705882352941,0.587212345834406
+"Jones_2003.csv","Scardinius erythrophthalmus","Site mean",14.62,3.39,11.63,"basal resource","no",1,6.5,1.9594390569932,1.2157689522192,1.95548544677386,1.07122900394097
+"klarner_2013.csv","Pergamasus crassipes","Site mean",1.65,0.07,-4.4,"basal resource","no",1,2,2.93359122688542,0.661977204611911,2.93334011805414,0.600692091352668
+"lake_2001.csv","Alosa pseudoharengus","Site mean",12.9,NA,5.2,"basal resource","no",1,1,NA,NA,3.46061469570527,NA
+"lake_2001.csv","Cyprinus carpio","Site mean",8.4,NA,2.4,"basal resource","no",1,NA,NA,NA,2.91736210054956,NA
+"lake_2001.csv","Cyprinus carpio","Site mean",10.5,NA,3.8,"basal resource","no",1,NA,NA,NA,3.14105434561368,NA
+"lake_2001.csv","Cyprinus carpio","Site mean",13.8,NA,4.8,"basal resource","no",1,NA,NA,NA,3.87604315082434,NA
+"lake_2001.csv","Cyprinus carpio","Study mean",10.9,2.7,NA,"basal resource","no",1,3,NA,NA,NA,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",8.7,NA,2.9,"basal resource","no",1,NA,NA,NA,2.85345003053124,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",8.6,NA,2.4,"basal resource","no",1,NA,NA,NA,2.98127417056788,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",9.3,NA,2.8,"basal resource","no",1,NA,NA,NA,3.07714227559536,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",11.5,NA,2.7,"basal resource","no",1,NA,NA,NA,3.81213108080602,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",12.5,NA,4,"basal resource","no",1,NA,NA,NA,3.71626297577855,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",12.1,NA,2.7,"basal resource","no",1,NA,NA,NA,4.00386729086098,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",12.9,NA,3.8,"basal resource","no",1,NA,NA,NA,3.9079991858335,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",13.1,NA,6.8,"basal resource","no",1,NA,NA,NA,3.01323020557704,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",12.7,NA,3.8,"basal resource","no",1,NA,NA,NA,3.84408711581518,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",13.1,NA,5.2,"basal resource","no",1,NA,NA,NA,3.52452676572359,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",14.5,NA,3.8,"basal resource","no",1,NA,NA,NA,4.41929574598005,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",13.1,NA,6.3,"basal resource","no",1,NA,NA,NA,3.17301038062284,NA
+"lake_2001.csv","Lepomis macrochirus","Site mean",16.3,NA,6.8,"basal resource","no",1,NA,NA,NA,4.03582332587014,NA
+"lake_2001.csv","Lepomis macrochirus","Study mean",12.2,2.2,NA,"basal resource","no",1,13,NA,NA,NA,NA
+"lake_2001.csv","Perca flavescens","Site mean",11.4,NA,4.9,"basal resource","no",1,NA,NA,NA,3.07714227559536,NA
+"lake_2001.csv","Perca flavescens","Site mean",7.9,NA,1.1,"basal resource","no",1,NA,NA,NA,3.17301038062284,NA
+"lake_2001.csv","Perca flavescens","Site mean",8.8,NA,-0.1,"basal resource","no",1,NA,NA,NA,3.84408711581518,NA
+"lake_2001.csv","Perca flavescens","Site mean",9.3,NA,2.9,"basal resource","no",1,NA,NA,NA,3.0451862405862,NA
+"lake_2001.csv","Perca flavescens","Site mean",10.2,NA,2.8,"basal resource","no",1,NA,NA,NA,3.36474659067779,NA
+"lake_2001.csv","Perca flavescens","Site mean",11.7,NA,2.7,"basal resource","no",1,NA,NA,NA,3.87604315082434,NA
+"lake_2001.csv","Perca flavescens","Site mean",11.8,NA,4,"basal resource","no",1,NA,NA,NA,3.49257073071443,NA
+"lake_2001.csv","Perca flavescens","Site mean",13.7,NA,4.8,"basal resource","no",1,NA,NA,NA,3.84408711581518,NA
+"lake_2001.csv","Perca flavescens","Site mean",14.2,NA,3.8,"basal resource","no",1,NA,NA,NA,4.32342764095258,NA
+"lake_2001.csv","Perca flavescens","Site mean",13,NA,6.8,"basal resource","no",1,NA,NA,NA,2.98127417056788,NA
+"lake_2001.csv","Perca flavescens","Site mean",13.5,NA,3.8,"basal resource","no",1,NA,NA,NA,4.09973539588846,NA
+"lake_2001.csv","Perca flavescens","Site mean",13.7,NA,6.3,"basal resource","no",1,NA,NA,NA,3.36474659067779,NA
+"lake_2001.csv","Perca flavescens","Site mean",13.3,NA,5.2,"basal resource","no",1,NA,NA,NA,3.58843883574191,NA
+"lake_2001.csv","Perca flavescens","Site mean",13.7,NA,2.7,"basal resource","no",1,NA,NA,NA,4.51516385100753,NA
+"lake_2001.csv","Perca flavescens","Site mean",16.6,NA,6.8,"basal resource","no",1,NA,NA,NA,4.13169143089762,NA
+"lake_2001.csv","Perca flavescens","Study mean",12.2,2.3,NA,"basal resource","no",1,15,NA,NA,NA,NA
+"Mantel_2004.csv","Parazacco spilurus","Individual",6.08,NA,0.39,"basal resource","no",1,1,NA,NA,2.81829839202117,NA
+"mccarthy_1997.csv","Sander vitreus","Individual",10.955,0.983428163304749,NA,"(uncertain, this is a NA in Potapov, need to go back to source)","unknown",NA,22,NA,NA,NA,NA
+"mccarthy_1997.csv","Sander vitreus","Study mean",10.955,0.983,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"mcvey_2011.csv","Canis latrans","Site mean",12.17,0.622253967444162,4,"basal resource","no",1,2,3.61223397853652,0.864095096184413,3.61080806024832,0.787078073798362
+"paszkowski_2004.csv","Perca flavescens (large yellow perch)","Site mean",12.9,0.1,0,"primary consumers","no",2,2,6.11927947862504,1.25954237440015,6.12232851618156,1.15440066385533
+"peterson_1993.csv","Thymallus arcticus (adult gonad, control)","Site mean",7.1,0.519615242270663,1.9,"basal resource","no",1,3,2.66317236303756,0.615711236468001,2.66171382047629,0.558753892411975
+"peterson_1993.csv","Thymallus arcticus (adult liver, control)","Site mean",7.3,0.346410161513775,1.9,"basal resource","no",1,3,2.72399804019816,0.615736274193728,2.72562589049461,0.561332706507066
+"peterson_1993.csv","Thymallus arcticus (adult muscle, control)","Site mean",8.3,0.447213595499958,1.9,"basal resource","no",1,5,3.04840575024367,0.706222226093101,3.0451862405862,0.640559106124544
+"rolff_2000.csv","Aurelia aurita","Site mean",5.8,0.85,3.9,"basal resource","no",1,5,1.60759998379832,0.47263900192998,1.60716466517403,0.419546605770873
+"rolff_2000.csv","Neomysis integer (05.10.1994)","Site mean",8.1,0.29,3.9,"basal resource","no",1,5,2.33994950635801,0.52345892052239,2.34215347038469,0.475166293700407
+"rolff_2000.csv","Neomysis integer (25.01.1995)","Site mean",9,0.24,3.9,"basal resource","no",1,5,2.6321342419623,0.591241677670975,2.62975778546713,0.534906129591023
+"rolff_2000.csv","Neomysis integer (31.08.1994)","Site mean",8.7,0.38,3.9,"basal resource","no",1,5,2.53632068194111,0.577995411971916,2.53388968043965,0.520968586940863
+"saito_2001.csv","Lepomis macrochirus","Site mean",6.69,NA,2.9,"primary consumers","no",2,7,NA,NA,3.21113372684714,NA
+"saito_2001.csv","Oncorhynchus tshawytscha","Individual",11.85,0.353553390593274,2.9,"primary consumers","no",2,2,4.86168268925882,0.910017411269022,4.86006513331976,0.834707851784375
+"saito_2001.csv","Oncorhynchus tshawytscha","Site mean",11.85,0.354,2.9,"primary consumers","no",2,2,4.85912664170961,0.91290065192809,4.86006513331976,0.834724225999596
+"saito_2001.csv","Salmo trutta","Individual",10.54,NA,2.9,"primary consumers","no",2,1,NA,NA,4.44144107469978,NA
+"tamelander_2006.csv","Gadus morhua","Site mean",14.8,0.3,5.3,"basal resource","no",1,5,4.03601107627881,0.958020482216057,4.03582332587014,0.877293998611913
+"urton_hobson_2005.csv","Canis latrans","Site mean",9,1.04,0.9,"primary consumers","no",2,42,4.5886695348241,0.896894283133733,4.58843883574191,0.819169421551614
+"urton_hobson_2005.csv","Canis lupus","Site mean",7.4,1.22,0.9,"primary consumers","no",2,47,4.07884448196032,0.808248002739998,4.07714227559536,0.728987322587203
+"urton_hobson_2005.csv","Lynx canadensis","Site mean",6.1,0.93,0.9,"primary consumers","no",2,3,3.65839510572992,0.664502523130555,3.66171382047629,0.603048795705452
+"urton_hobson_2005.csv","Vulpes vulpes","Site mean",9.5,1.3,0.9,"primary consumers","no",2,9,4.74675804483412,0.976872329059223,4.74821901078771,0.886652459749578
+"vander_zanden_1997.csv","Perca flavescens","Individual",9.87474074074074,1.12254095668274,NA,"primary consumers","yes",2,27,5.15633636198689,1.05441728229962,5.15557560817484,0.961870967577935
+"vander_zanden_1997.csv","Sander vitreus","Individual",12.5666,1.09572585784746,NA,"primary consumers","yes",2,10,6.01984777810296,1.28279365768103,6.01578709546102,1.17136635321242
+"zalewski_2014.csv","Harpalus rufipes","Site mean",7.73,2.01,NA,"basal resource","yes",1,8,3.47106966990259,1.03691983608291,3.47020150620802,0.939752414670386
+"zalewski_2014.csv","Pterostichus melanarius","Site mean",7.22,1.29,NA,"basal resource","yes",1,136,3.3102630573857,0.869523103868825,3.30722572766131,0.787745521820279
+"zalewski_2014.csv","Pterostichus niger","Site mean",6.81,1.18,NA,"basal resource","yes",1,99,3.17596178334702,0.822312676309378,3.17620598412375,0.744307889910364
