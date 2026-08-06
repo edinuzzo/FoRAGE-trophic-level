@@ -292,6 +292,41 @@ ggplot(
   ) +
   theme_classic()
 
+
+
+
+
+## Create master species list with species, major grouping, and habitat only
+master_species_list <- fpc %>%
+  filter(
+    !is.na(species),
+    species != ""
+  ) %>%
+  group_by(species) %>%
+  summarise(
+    Major.grouping.1 = paste(
+      sort(unique(Major.grouping.1[!is.na(Major.grouping.1) &
+                                     Major.grouping.1 != ""])),
+      collapse = "; "
+    ),
+    Habitat = paste(
+      sort(unique(Habitat[!is.na(Habitat) &
+                            Habitat != ""])),
+      collapse = "; "
+    ),
+    .groups = "drop"
+  ) %>%
+  arrange(species)
+
+View(master_species_list)
+
+
+
+
+
+
+
+
 ##Identify priority groups
 priority_groups <- group_coverage %>%
   arrange(desc(missing_species), percent_represented)
